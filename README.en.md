@@ -2,8 +2,7 @@
 
 [中文](README.md) | **English**
 
-A pure inertial navigation solution in Python following Chapter 6 of the textbook
-(twin-sample coning/sculling compensation): epoch-by-epoch updates of
+A pure inertial navigation solution in Python following twin-sample coning/sculling compensation: epoch-by-epoch updates of
 **attitude (quaternion)**, **velocity**, and **position**, extended with
 zero-velocity update (ZUPT) and validated epoch by epoch on two datasets.
 
