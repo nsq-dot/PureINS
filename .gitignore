@@ -1,0 +1,22 @@
+# ---- 原始数据：data 约 307 MB，单文件超过 GitHub 100 MB 限制 ----
+# 只保留各数据目录里的说明文档
+data/**
+!data/**/
+!data/**/README.md
+
+# ---- 运行输出：bin/csv 约 310 MB；只保留结果图 ----
+out/*
+!out/figures/
+out/figures/*
+!out/figures/*.png
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- IDE ----
+.idea/
+
+# ---- 系统文件 ----
+.DS_Store
+Thumbs.db
